@@ -39,7 +39,33 @@
       "name": "精细动漫",
       "referenceDir": "S02/references",
       "sampleDir": "S02/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S02-samples-01-person",
+          "kind": "samples",
+          "path": "S02/samples/01-person.png",
+          "preview": "S02/previews/samples-01-person.jpg",
+          "sourceFile": "01-person.png",
+          "width": 396,
+          "height": 536,
+          "sha256": "f08fe34ce6d9c5631a042a49991c05a7876dda85a9bd7f25b8167f5b9e06164b",
+          "publicationReview": false,
+          "status": "approved"
+        },
+        {
+          "id": "S02-samples-01-car",
+          "kind": "samples",
+          "path": "S02/samples/01-car.png",
+          "preview": "S02/previews/samples-01-car.jpg",
+          "sourceFile": "01-car.png",
+          "width": 464,
+          "height": 386,
+          "sha256": "1feb46271b07270cc24911f820aeae0550d45e49b4742d795cb66f1129fc2ebe",
+          "publicationReview": false,
+          "status": "approved"
+        }
+      ],
+      "cover": "S02/previews/samples-01-person.jpg"
     },
     {
       "id": "S03",
