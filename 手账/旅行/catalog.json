@@ -72,7 +72,33 @@
       "name": "双色手绘速写",
       "referenceDir": "S03/references",
       "sampleDir": "S03/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S03-samples-01",
+          "kind": "samples",
+          "path": "S03/samples/01.png",
+          "preview": "S03/previews/samples-01.jpg",
+          "sourceFile": "01.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "ea16211ed8765afcf52fab2a7f769e7a1bb879992bdd698d3e86c74836fd19f4",
+          "publicationReview": false,
+          "status": "approved"
+        },
+        {
+          "id": "S03-samples-02",
+          "kind": "samples",
+          "path": "S03/samples/02.png",
+          "preview": "S03/previews/samples-02.jpg",
+          "sourceFile": "02.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "be1b2635884ad014141eb4031f044de227582949de9221baa5b29e764b8e4b02",
+          "publicationReview": false,
+          "status": "approved"
+        }
+      ],
+      "cover": "S03/previews/samples-01.jpg"
     },
     {
       "id": "S04-A",
