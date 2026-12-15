@@ -6,7 +6,33 @@
       "name": "复古水粉",
       "referenceDir": "S01/references",
       "sampleDir": "S01/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S01-samples-01",
+          "kind": "samples",
+          "path": "S01/samples/01.jpg",
+          "preview": "S01/previews/samples-01.jpg",
+          "sourceFile": "24943.jpg",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "d7da7031fd94499cdf9035fd652dd6c8672c18a11a7b41ccab7ae74a9e195ad8",
+          "publicationReview": false,
+          "status": "approved"
+        },
+        {
+          "id": "S01-samples-02",
+          "kind": "samples",
+          "path": "S01/samples/02.png",
+          "preview": "S01/previews/samples-02.jpg",
+          "sourceFile": "24698.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "8bfcee5cdacbf25d59e60f89fac93ad68f3cf23bbcb28324723d7719e712f519",
+          "publicationReview": false,
+          "status": "approved"
+        }
+      ],
+      "cover": "S01/previews/samples-01.jpg"
     },
     {
       "id": "S02",
@@ -27,21 +53,99 @@
       "name": "复古邮票",
       "referenceDir": "S04-A/references",
       "sampleDir": "S04-A/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S04-A-samples-01",
+          "kind": "samples",
+          "path": "S04-A/samples/01.png",
+          "preview": "S04-A/previews/samples-01.jpg",
+          "sourceFile": "a_vintage_postage_stamp_style_illustration_on_text.png",
+          "width": 1448,
+          "height": 1086,
+          "sha256": "b2c66ed26b7b93de0e455c3c466b9aa93661d09e41b6293a84b3048ea6927c5c",
+          "publicationReview": false,
+          "status": "style-approved-historical-example"
+        },
+        {
+          "id": "S04-A-samples-02",
+          "kind": "samples",
+          "path": "S04-A/samples/02.png",
+          "preview": "S04-A/previews/samples-02.jpg",
+          "sourceFile": "a_vintage_stamp_style_illustration_on_cream_textur.png",
+          "width": 1448,
+          "height": 1086,
+          "sha256": "4a06c7f1c8cc8dd04b2200b88f27ea91ff80e3c7be96d6ea8321245247574884",
+          "publicationReview": false,
+          "status": "style-approved-historical-example"
+        }
+      ],
+      "cover": "S04-A/previews/samples-01.jpg"
     },
     {
       "id": "S04-B",
       "name": "复古印章",
       "referenceDir": "S04-B/references",
       "sampleDir": "S04-B/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S04-B-samples-01",
+          "kind": "samples",
+          "path": "S04-B/samples/01.png",
+          "preview": "S04-B/previews/samples-01.jpg",
+          "sourceFile": "a_textured_beige_paper_background_with_a_distress.png",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "36b3d6ef22f2be1d545a2642c0d6b5c3e7c7b0928fb04a56823f6f78aa54c255",
+          "publicationReview": false,
+          "status": "style-approved-historical-example"
+        },
+        {
+          "id": "S04-B-samples-02",
+          "kind": "samples",
+          "path": "S04-B/samples/02.png",
+          "preview": "S04-B/previews/samples-02.jpg",
+          "sourceFile": "আপন_uploaded_photo_campus_tower_is_reimagined_a.png",
+          "width": 1448,
+          "height": 1086,
+          "sha256": "e0467f44422f43c7274646281f46b861ca98efc518efa7a8361e10d5c9c261c6",
+          "publicationReview": false,
+          "status": "style-approved-historical-example"
+        }
+      ],
+      "cover": "S04-B/previews/samples-01.jpg"
     },
     {
       "id": "S04-C",
       "name": "浓彩套印版画 V1.1",
       "referenceDir": "S04-C/references",
       "sampleDir": "S04-C/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "S04-C-samples-01",
+          "kind": "samples",
+          "path": "S04-C/samples/01.png",
+          "preview": "S04-C/previews/samples-01.jpg",
+          "sourceFile": "image_shows_a_vintage_engraved_poster_illustratio.png",
+          "width": 1101,
+          "height": 1428,
+          "sha256": "1b3daed3abad812664adbc3122eec42b7319c5bd71a3e654a3b286542adc773b",
+          "publicationReview": false,
+          "status": "approved"
+        },
+        {
+          "id": "S04-C-samples-02",
+          "kind": "samples",
+          "path": "S04-C/samples/02.png",
+          "preview": "S04-C/previews/samples-02.jpg",
+          "sourceFile": "a_vintage_engraved_riso_style_colored_illustration.png",
+          "width": 1536,
+          "height": 1024,
+          "sha256": "4137d237442ffcf84141c280f008157a61dd923ff3d1f10d98af5f1723ba0f7f",
+          "publicationReview": false,
+          "status": "approved"
+        }
+      ],
+      "cover": "S04-C/previews/samples-01.jpg"
     },
     {
       "id": "T01",
