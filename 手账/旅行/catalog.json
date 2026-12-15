@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "styles": [
+    {
+      "id": "S01",
+      "name": "复古水粉",
+      "referenceDir": "S01/references",
+      "sampleDir": "S01/samples",
+      "assets": []
+    },
+    {
+      "id": "S02",
+      "name": "精细动漫",
+      "referenceDir": "S02/references",
+      "sampleDir": "S02/samples",
+      "assets": []
+    },
+    {
+      "id": "S03",
+      "name": "双色手绘速写",
+      "referenceDir": "S03/references",
+      "sampleDir": "S03/samples",
+      "assets": []
+    },
+    {
+      "id": "S04-A",
+      "name": "复古邮票",
+      "referenceDir": "S04-A/references",
+      "sampleDir": "S04-A/samples",
+      "assets": []
+    },
+    {
+      "id": "S04-B",
+      "name": "复古印章",
+      "referenceDir": "S04-B/references",
+      "sampleDir": "S04-B/samples",
+      "assets": []
+    },
+    {
+      "id": "S04-C",
+      "name": "浓彩套印版画 V1.1",
+      "referenceDir": "S04-C/references",
+      "sampleDir": "S04-C/samples",
+      "assets": []
+    },
+    {
+      "id": "T01",
+      "name": "手绘旅行手账 V2.8",
+      "referenceDir": "T01/references",
+      "sampleDir": "T01/samples",
+      "assets": []
+    }
+  ]
+}
