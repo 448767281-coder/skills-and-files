@@ -201,10 +201,62 @@
     },
     {
       "id": "T01",
-      "name": "手绘旅行手账 V2.8",
+      "name": "手绘旅行手账",
       "referenceDir": "T01/references",
       "sampleDir": "T01/samples",
-      "assets": []
+      "assets": [
+        {
+          "id": "T01-samples-01",
+          "kind": "samples",
+          "path": "T01/samples/hong-kong-day-journal.jpeg",
+          "preview": "T01/previews/hong-kong-day-journal.jpg",
+          "sourceFile": "25037.png",
+          "width": 1152,
+          "height": 1536,
+          "sha256": "80798f82ac60eab4bdaadfe9331c1991c770eb5e5c04fc7b4537e616d93d2a32",
+          "publicationReview": false,
+          "status": "approved",
+          "mode": "journal",
+          "lighting": "day"
+        },
+        {
+          "id": "T01-samples-02",
+          "kind": "samples",
+          "path": "T01/samples/hong-kong-night-map.jpeg",
+          "preview": "T01/previews/hong-kong-night-map.jpg",
+          "sourceFile": "25038.png",
+          "width": 1152,
+          "height": 1536,
+          "sha256": "8530aaf578ec91d61dfe6c06b847c9407d017248bee9833b556eecbc171a943f",
+          "publicationReview": false,
+          "status": "approved",
+          "mode": "map",
+          "lighting": "night"
+        }
+      ],
+      "version": "1.1",
+      "cover": "T01/previews/hong-kong-day-journal.jpg",
+      "spec": "T01/spec/SKILL.md",
+      "triggers": [
+        "T01",
+        "T1",
+        "旅行手账制作"
+      ],
+      "options": {
+        "lighting": [
+          "day",
+          "night"
+        ],
+        "mode": [
+          "journal",
+          "map"
+        ]
+      },
+      "upstream": {
+        "name": "mooselog-travel-routebook",
+        "version": "2.8",
+        "notes": "T01/spec/UPSTREAM.md"
+      }
     }
   ]
 }
